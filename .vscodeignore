@@ -1,0 +1,14 @@
+.vscode/**
+.vscode-test/**
+src/**
+__mocks__/**
+coverage/**
+out/test/**
+.gitignore
+eslint.config.mjs
+.editorconfig
+jest.config.js
+tsconfig.json
+CHANGELOG.md
+**/*.map
+**/*.test.js
